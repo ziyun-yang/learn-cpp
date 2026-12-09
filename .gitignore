@@ -1,0 +1,17 @@
+# CLion / JetBrains
+.idea/
+*.iml
+
+# CMake 构建产物
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# 可执行文件
+build/
+bin/
+*.out
+*.exe
+
+# Mac 系统文件
+.DS_Store
