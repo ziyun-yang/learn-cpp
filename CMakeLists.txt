@@ -28,5 +28,4 @@ add_executable(05_06_str_len_recur_no_tmp.c 05-函数/examples/05_06_str_len_rec
 add_executable(05_07_factorial.c 05-函数/examples/05_07_factorial.c)
 add_executable(05_08_fibonacci.c 05-函数/examples/05_08_fibonacci.c)
 add_executable(05_09_hanoi_tower.c 05-函数/examples/05_09_hanoi_tower.c)
-
-
+add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
