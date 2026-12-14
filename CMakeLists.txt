@@ -9,6 +9,7 @@ add_executable(hello hello.c)
 # ========== part 1 初识C语言 ==========
 add_executable(01_01_calculate_expression.c 01-初识C语言/exercises/01_01_calculate_expression.c)
 add_executable(01_02_prev_next_char.c 01-初识C语言/exercises/01_02_prev_next_char.c)
+add_executable(01_03_temp_convert.c 01-初识C语言/exercises/01_03_temp_convert.c)
 
 # ========== 第3章 分支程序设计 ==========
 add_executable(03_01_pass_exam.c 03-分支程序设计/examples/03_01_pass_exam.c)
