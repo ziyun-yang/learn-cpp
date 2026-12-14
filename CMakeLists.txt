@@ -6,6 +6,9 @@ set(CMAKE_C_STANDARD 99)
 # 入门示例
 add_executable(hello hello.c)
 
+# ========== part 1 初识C语言 ==========
+add_executable(01_01_calculate_expression.c 01-初识C语言/exercises/01_01_calculate_expression.c)
+
 # ========== 第3章 分支程序设计 ==========
 add_executable(03_01_pass_exam.c 03-分支程序设计/examples/03_01_pass_exam.c)
 add_executable(03_03_quadratic.c 03-分支程序设计/examples/03_03_quadratic.c)
