@@ -19,12 +19,14 @@ add_executable(03_01_pass_exam.c 03-分支程序设计/examples/03_01_pass_exam.
 add_executable(03_03_quadratic.c 03-分支程序设计/examples/03_03_quadratic.c)
 add_executable(03_04_leap_year.c 03-分支程序设计/examples/03_04_leap_year.c)
 add_executable(03_05_score_level.c 03-分支程序设计/examples/03_05_score_level.c)
+add_executable(03_01_three_num_sort.c 03-分支程序设计/exercises/03_01_three_num_sort.c)
 
 # ========== 第4章 循环程序设计 ==========
 add_executable(04_01_count_nine_in_100.c 04-循环程序设计/exercisers/04_01_count_nine_in_100.c)
 add_executable(04_02_alternating_sum_1_to_100.c 04-循环程序设计/exercisers/04_02_alternating_sum_1_to_100.c)
 add_executable(04_03_max_of_ten_nums.c 04-循环程序设计/exercisers/04_03_max_of_ten_nums.c)
 add_executable(04_04_multiplication_table.c 04-循环程序设计/exercisers/04_04_multiplication_table.c)
+add_executable(04_05_bracket_count.c 04-循环程序设计/exercisers/04_05_bracket_count.c)
 
 # ========== 第5章 函数 ==========
 add_executable(05_01_find_prime_number.c 05-函数/examples/05_01_find_prime_number.c)
@@ -40,4 +42,5 @@ add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
 
 
-add_executable(03_01_three_num_sort.c 03-分支程序设计/exercises/03_01_three_num_sort.c)
+
+
