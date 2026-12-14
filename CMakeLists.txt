@@ -27,6 +27,7 @@ add_executable(04_02_alternating_sum_1_to_100.c 04-循环程序设计/exercisers
 add_executable(04_03_max_of_ten_nums.c 04-循环程序设计/exercisers/04_03_max_of_ten_nums.c)
 add_executable(04_04_multiplication_table.c 04-循环程序设计/exercisers/04_04_multiplication_table.c)
 add_executable(04_05_bracket_count.c 04-循环程序设计/exercisers/04_05_bracket_count.c)
+add_executable(04_06_nested_func.c 04-循环程序设计/exercisers/04_06_nested_func.c)
 
 # ========== 第5章 函数 ==========
 add_executable(05_01_find_prime_number.c 05-函数/examples/05_01_find_prime_number.c)
@@ -40,7 +41,6 @@ add_executable(05_08_fibonacci.c 05-函数/examples/05_08_fibonacci.c)
 add_executable(05_09_hanoi_tower.c 05-函数/examples/05_09_hanoi_tower.c)
 add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
-
 
 
 
