@@ -8,6 +8,7 @@ add_executable(hello hello.c)
 
 # ========== part 1 初识C语言 ==========
 add_executable(01_01_calculate_expression.c 01-初识C语言/exercises/01_01_calculate_expression.c)
+add_executable(01_02_prev_next_char.c 01-初识C语言/exercises/01_02_prev_next_char.c)
 
 # ========== 第3章 分支程序设计 ==========
 add_executable(03_01_pass_exam.c 03-分支程序设计/examples/03_01_pass_exam.c)
@@ -33,3 +34,4 @@ add_executable(05_08_fibonacci.c 05-函数/examples/05_08_fibonacci.c)
 add_executable(05_09_hanoi_tower.c 05-函数/examples/05_09_hanoi_tower.c)
 add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
+
