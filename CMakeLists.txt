@@ -40,3 +40,4 @@ add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
 
 
+add_executable(03_01_three_num_sort.c 03-分支程序设计/exercises/03_01_three_num_sort.c)
