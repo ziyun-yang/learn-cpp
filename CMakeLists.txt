@@ -34,6 +34,7 @@ add_executable(04_09_armstrong_3digit.c 04-循环程序设计/exercisers/04_09_a
 add_executable(04_10_einstein_stair.c 04-循环程序设计/exercisers/04_10_einstein_stair.c)
 add_executable(04_11_calc_exp_x.c 04-循环程序设计/exercisers/04_11_calc_exp_x.c)
 add_executable(04_12_number_pyramid.c 04-循环程序设计/exercisers/04_12_number_pyramid.c)
+add_executable(04_13_ball_rebound.c 04-循环程序设计/exercisers/04_13_ball_rebound.c)
 
 # ========== 第5章 函数 ==========
 add_executable(05_01_find_prime_number.c 05-函数/examples/05_01_find_prime_number.c)
