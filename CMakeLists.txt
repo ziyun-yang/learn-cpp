@@ -33,6 +33,7 @@ add_executable(04_08_multiple_357.c 04-循环程序设计/exercisers/04_08_multi
 add_executable(04_09_armstrong_3digit.c 04-循环程序设计/exercisers/04_09_armstrong_3digit.c)
 add_executable(04_10_einstein_stair.c 04-循环程序设计/exercisers/04_10_einstein_stair.c)
 add_executable(04_11_calc_exp_x.c 04-循环程序设计/exercisers/04_11_calc_exp_x.c)
+add_executable(04_12_number_pyramid.c 04-循环程序设计/exercisers/04_12_number_pyramid.c)
 
 # ========== 第5章 函数 ==========
 add_executable(05_01_find_prime_number.c 05-函数/examples/05_01_find_prime_number.c)
@@ -46,6 +47,3 @@ add_executable(05_08_fibonacci.c 05-函数/examples/05_08_fibonacci.c)
 add_executable(05_09_hanoi_tower.c 05-函数/examples/05_09_hanoi_tower.c)
 add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
-
-
-
