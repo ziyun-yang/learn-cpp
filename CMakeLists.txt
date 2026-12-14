@@ -45,4 +45,4 @@ add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
 
 
-
+add_executable(04_09_armstrong_3digit.c 04-循环程序设计/exercisers/04_09_armstrong_3digit.c)
