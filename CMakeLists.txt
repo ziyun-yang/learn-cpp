@@ -49,4 +49,4 @@ add_executable(05_08_fibonacci.c 05-函数/examples/05_08_fibonacci.c)
 add_executable(05_09_hanoi_tower.c 05-函数/examples/05_09_hanoi_tower.c)
 add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
-
+add_executable(05_01_combination.c 05-函数/exercises/05_01_combination.c)
