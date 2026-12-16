@@ -87,6 +87,7 @@ add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base
 
 ## exercises
 add_executable(08_01_complex_operation.c 08-结构体/exercises/08_01_complex_operation.c)
+add_executable(08_02_teacher_info.c 08-结构体/exercises/08_02_teacher_info.c)
 
 # ========== 第9章 递归程序设计 ==========
 
@@ -111,4 +112,3 @@ add_executable(08_01_complex_operation.c 08-结构体/exercises/08_01_complex_op
 ## examples
 
 ## exercises
-
