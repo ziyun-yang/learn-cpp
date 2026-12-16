@@ -89,6 +89,7 @@ add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base
 add_executable(08_01_complex_operation.c 08-结构体/exercises/08_01_complex_operation.c)
 add_executable(08_02_teacher_info.c 08-结构体/exercises/08_02_teacher_info.c)
 add_executable(08_03_student_score_sort.c 08-结构体/exercises/08_03_student_score_sort.c)
+add_executable(08_04_student_max_total.c 08-结构体/exercises/08_04_student_max_total.c)
 
 # ========== 第9章 递归程序设计 ==========
 
