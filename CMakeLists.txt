@@ -7,6 +7,8 @@ set(CMAKE_C_STANDARD 99)
 add_executable(hello hello.c)
 
 # ========== part 1 初识C语言 ==========
+
+## exercises
 add_executable(01_01_calculate_expression.c 01-初识C语言/exercises/01_01_calculate_expression.c)
 add_executable(01_02_prev_next_char.c 01-初识C语言/exercises/01_02_prev_next_char.c)
 add_executable(01_03_temp_convert.c 01-初识C语言/exercises/01_03_temp_convert.c)
@@ -15,13 +17,20 @@ add_executable(01_05_point_plane_distance.c 01-初识C语言/exercises/01_05_poi
 add_executable(01_06_time_convert.c 01-初识C语言/exercises/01_06_time_convert.c)
 
 # ========== 第3章 分支程序设计 ==========
+
+## examples
 add_executable(03_01_pass_exam.c 03-分支程序设计/examples/03_01_pass_exam.c)
 add_executable(03_03_quadratic.c 03-分支程序设计/examples/03_03_quadratic.c)
 add_executable(03_04_leap_year.c 03-分支程序设计/examples/03_04_leap_year.c)
 add_executable(03_05_score_level.c 03-分支程序设计/examples/03_05_score_level.c)
+
+## exercises
 add_executable(03_01_three_num_sort.c 03-分支程序设计/exercises/03_01_three_num_sort.c)
 
 # ========== 第4章 循环程序设计 ==========
+## examples
+
+## exercises
 add_executable(04_01_count_nine_in_100.c 04-循环程序设计/exercisers/04_01_count_nine_in_100.c)
 add_executable(04_02_alternating_sum_1_to_100.c 04-循环程序设计/exercisers/04_02_alternating_sum_1_to_100.c)
 add_executable(04_03_max_of_ten_nums.c 04-循环程序设计/exercisers/04_03_max_of_ten_nums.c)
@@ -38,6 +47,8 @@ add_executable(04_13_ball_rebound.c 04-循环程序设计/exercisers/04_13_ball_
 add_executable(04_14_contest_student.c 04-循环程序设计/exercisers/04_14_contest_student.c)
 
 # ========== 第5章 函数 ==========
+
+## examples
 add_executable(05_01_find_prime_number.c 05-函数/examples/05_01_find_prime_number.c)
 add_executable(05_02_printf_leap_year.c 05-函数/examples/05_02_printf_leap_year.c)
 add_executable(05_03_binary_search_basic.c 05-函数/examples/05_03_binary_search_basic.c)
@@ -49,8 +60,53 @@ add_executable(05_08_fibonacci.c 05-函数/examples/05_08_fibonacci.c)
 add_executable(05_09_hanoi_tower.c 05-函数/examples/05_09_hanoi_tower.c)
 add_executable(05_10_sum_of_digits.c 05-函数/examples/05_10_sum_of_digits.c)
 add_executable(05_11_n_pow_recursion.c 05-函数/examples/05_11_n_pow_recursion.c)
+
+## exercises
 add_executable(05_01_combination.c 05-函数/exercises/05_01_combination.c)
 add_executable(05_02_reverse_number.c 05-函数/exercises/05_02_reverse_number.c)
 add_executable(05_03_polygon_perimeter.c 05-函数/exercises/05_03_polygon_perimeter.c)
 add_executable(05_o4_automorphic_number.c 05-函数/exercises/05_o4_automorphic_number.c)
+
+# ========== 第6章 数组 ==========
+
+## examples
+add_executable(06_01_bubble_sort.c 06-数组/examples/06_01_bubble_sort.c)
+
+## exercises
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
+
+# ========== 第7章 指针 ==========
+
+## examples
+
+## exercises
+
+# ========== 第8章 结构体 ==========
+
+## examples
+
+## exercises
+
+# ========== 第9章 递归程序设计 ==========
+
+## examples
+
+## exercises
+
+# ========== 第10章 文件 ==========
+
+## examples
+
+## exercises
+
+# ========== 第11章 结构化程序开发 ==========
+
+## examples
+
+## exercises
+
+# ========== 第12章 动态数据结构 ==========
+
+## examples
+
+## exercises
