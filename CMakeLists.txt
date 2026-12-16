@@ -98,6 +98,7 @@ add_executable(08_04_student_max_total.c 08-结构体/exercises/08_04_student_ma
 ## exercises
 add_executable(09_01_combination_number.c 09-递归程序设计/exercises/09_01_combination_number.c)
 add_executable(09_02_cut_stick.c 09-递归程序设计/exercises/09_02_cut_stick.c)
+add_executable(09_03_decimal_to_any_base_recursive.c 09-递归程序设计/exercises/09_03_decimal_to_any_base_recursive.c)
 
 # ========== 第10章 文件 ==========
 
