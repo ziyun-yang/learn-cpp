@@ -112,6 +112,7 @@ add_executable(09_04_binary_search_recursive.c 09-递归程序设计/exercises/0
 ## examples
 
 ## exercises
+add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/11_01_integer_decomposition.c)
 
 # ========== 第12章 动态数据结构 ==========
 
