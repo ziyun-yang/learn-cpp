@@ -121,3 +121,4 @@ add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/
 ## examples
 
 ## exercises
+add_executable(06_03_three_sorts_statistics.c 06-数组/exercises/06_03_three_sorts_statistics.c)
