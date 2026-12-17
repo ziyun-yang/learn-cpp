@@ -77,6 +77,7 @@ add_executable(06_01_bracket_matching.c 06-数组/exercises/06_01_bracket_matchi
 add_executable(06_02_n_multiple_pairs.c 06-数组/exercises/06_02_n_multiple_pairs.c)
 add_executable(06_03_three_sorts_statistics.c 06-数组/exercises/06_03_three_sorts_statistics.c)
 add_executable(06_04_remove_duplicates.c 06-数组/exercises/06_04_remove_duplicates.c)
+add_executable(06_05_move_zeroes.c 06-数组/exercises/06_05_move_zeroes.c)
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
 
 # ========== 第7章 指针 ==========
@@ -123,4 +124,3 @@ add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/
 ## examples
 
 ## exercises
-
