@@ -5,7 +5,7 @@
 int main() {
     int h,m,s;
     scanf("%d",&s);
-    h = (s / 3600) % 25;
+    h = (s / 3600) % 24;
     m = (s / 60) % 60;
     s = s % 60;
     printf("%2d:%2d:%2d\n",h,m,s);
