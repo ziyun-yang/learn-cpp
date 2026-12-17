@@ -74,6 +74,7 @@ add_executable(06_01_bubble_sort.c 06-数组/examples/06_01_bubble_sort.c)
 
 ## exercises
 add_executable(06_01_bracket_matching.c 06-数组/exercises/06_01_bracket_matching.c)
+add_executable(06_02_n_multiple_pairs.c 06-数组/exercises/06_02_n_multiple_pairs.c)
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
 
 # ========== 第7章 指针 ==========
