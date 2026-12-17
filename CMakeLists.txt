@@ -73,6 +73,7 @@ add_executable(05_o4_automorphic_number.c 05-函数/exercises/05_o4_automorphic_
 add_executable(06_01_bubble_sort.c 06-数组/examples/06_01_bubble_sort.c)
 
 ## exercises
+add_executable(06_01_bracket_matching.c 06-数组/exercises/06_01_bracket_matching.c)
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
 
 # ========== 第7章 指针 ==========
