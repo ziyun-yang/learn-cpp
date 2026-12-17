@@ -84,6 +84,7 @@ add_executable(06_08_matrix_transpose.c 06-数组/exercises/06_08_matrix_transpo
 add_executable(06_09_matrix_symmetric_check.c 06-数组/exercises/06_09_matrix_symmetric_check.c)
 add_executable(06_10_string_reverse.c 06-数组/exercises/06_10_string_reverse.c)
 add_executable(06_11_josephus_problem.c 06-数组/exercises/06_11_josephus_problem.c)
+add_executable(06_12_number_to_english.c 06-数组/exercises/06_12_number_to_english.c)
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
 
 # ========== 第7章 指针 ==========
