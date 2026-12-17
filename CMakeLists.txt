@@ -80,6 +80,7 @@ add_executable(06_04_remove_duplicates.c 06-数组/exercises/06_04_remove_duplic
 add_executable(06_05_move_zeroes.c 06-数组/exercises/06_05_move_zeroes.c)
 add_executable(06_06_circular_right_shift.c 06-数组/exercises/06_06_circular_right_shift.c)
 add_executable(06_07_matrix_duplicate_check.c 06-数组/exercises/06_07_matrix_duplicate_check.c)
+add_executable(06_08_matrix_transpose.c 06-数组/exercises/06_08_matrix_transpose.c)
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
 
 # ========== 第7章 指针 ==========
