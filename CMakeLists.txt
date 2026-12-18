@@ -98,6 +98,7 @@ add_executable(07_02_char_count_pointer.c 07-指针/exercises/07_02_char_count_p
 add_executable(07_03_matrix_sort.c 07-指针/exercises/07_03_matrix_sort.c)
 add_executable(07_04_str_delete.c 07-指针/exercises/07_04_str_delete.c)
 add_executable(07_05_valid_identifier.c 07-指针/exercises/07_05_valid_identifier.c)
+add_executable(07_06_upper_mirror_replace.c 07-指针/exercises/07_06_upper_mirror_replace.c)
 
 # ========== 第8章 结构体 ==========
 
