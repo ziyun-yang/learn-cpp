@@ -94,6 +94,7 @@ add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base
 
 ## exercises
 add_executable(07_01_my_strlen.c 07-指针/exercises/07_01_my_strlen.c)
+add_executable(07_02_char_count_pointer.c 07-指针/exercises/07_02_char_count_pointer.c)
 
 # ========== 第8章 结构体 ==========
 
