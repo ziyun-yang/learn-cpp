@@ -144,3 +144,4 @@ add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/
 ## 1
 add_executable(final_01_array_reverse.c 期末模拟/1/final_01_array_reverse.c)
 add_executable(final_02_my_strcat.c 期末模拟/1/final_02_my_strcat.c)
+add_executable(final_03_matrix_diagonal_sum.c 期末模拟/1/final_03_matrix_diagonal_sum.c)
