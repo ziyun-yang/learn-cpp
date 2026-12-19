@@ -139,3 +139,7 @@ add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/
 ## examples
 
 ## exercises
+
+#========== 期末模拟 ==========
+## 1
+add_executable(final_01_array_reverse.c 期末模拟/1/final_01_array_reverse.c)
