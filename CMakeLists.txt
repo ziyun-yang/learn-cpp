@@ -148,3 +148,4 @@ add_executable(final_03_matrix_diagonal_sum.c 期末模拟/1/final_03_matrix_dia
 add_executable(final_04_selection_sort_desc.c 期末模拟/1/final_04_selection_sort_desc.c)
 add_executable(final_05_delete_target_char.c 期末模拟/1/final_05_delete_target_char.c)
 add_executable(final_06_score_sort.c 期末模拟/1/final_06_score_sort.c)
+add_executable(final_02_01_factorial_function.c 期末模拟/2/final_02_01_factorial_function.c)
