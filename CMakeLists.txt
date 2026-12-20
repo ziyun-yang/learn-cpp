@@ -152,3 +152,4 @@ add_executable(final_02_01_factorial_function.c 期末模拟/2/final_02_01_facto
 add_executable(final_02_02_case_flip.c 期末模拟/2/final_02_02_case_flip.c)
 add_executable(final_set2_03_row_max.c 期末模拟/2/final_set2_03_row_max.c)
 add_executable(final_set2_04_my_strcpy.c 期末模拟/2/final_set2_04_my_strcpy.c)
+add_executable(final_set2_05_insertion_sort.c 期末模拟/2/final_set2_05_insertion_sort.c)
