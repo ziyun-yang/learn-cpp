@@ -150,3 +150,4 @@ add_executable(final_05_delete_target_char.c 期末模拟/1/final_05_delete_targ
 add_executable(final_06_score_sort.c 期末模拟/1/final_06_score_sort.c)
 add_executable(final_02_01_factorial_function.c 期末模拟/2/final_02_01_factorial_function.c)
 add_executable(final_02_02_case_flip.c 期末模拟/2/final_02_02_case_flip.c)
+add_executable(final_set2_03_row_max.c 期末模拟/2/final_set2_03_row_max.c)
