@@ -15,6 +15,6 @@ int main() {
     scanf("%[^\n]",str);
     char dest[200];
     char *s = my_strcpy(dest,str);
-    printf("%s",s);
+    printf("%s\n",s);
     return 0;
 }
