@@ -162,3 +162,4 @@ add_executable(final_review_02_str_reverse.c 期末模拟/3/final_review_02_str_
 add_executable(final_review_03_array_search.c 期末模拟/3/final_review_03_array_search.c)
 add_executable(final_review_04_row_col_sum.c 期末模拟/3/final_review_04_row_col_sum.c)
 add_executable(final_review_05_sort_deduplicate.c 期末模拟/3/final_review_05_sort_deduplicate.c)
+add_executable(final_review_06_word_count.c 期末模拟/3/final_review_06_word_count.c)
