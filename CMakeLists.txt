@@ -158,3 +158,4 @@ add_executable(final_set2_04_my_strcpy.c 期末模拟/2/final_set2_04_my_strcpy.
 add_executable(final_set2_05_insertion_sort.c 期末模拟/2/final_set2_05_insertion_sort.c)
 add_executable(final_set2_06_stu_score_sort.c 期末模拟/2/final_set2_06_stu_score_sort.c)
 
+add_executable(final_review_01_is_prime.c 期末模拟/3/final_review_01_is_prime.c)
