@@ -126,6 +126,7 @@ add_executable(09_04_binary_search_recursive.c 09-递归程序设计/exercises/0
 ## examples
 add_executable(10_01_calculate_file_ch_line.c 10-文件/examples/10_01_calculate_file_ch_line.c)
 add_executable(10_02_copy_a_to_b.c 10-文件/examples/10_02_copy_a_to_b.c)
+add_executable(10_03_read_student.c 10-文件/examples/10_03_read_student.c)
 
 ## exercises
 
