@@ -21,8 +21,8 @@ int main() {
         for(int j=0;j<n-1-i;j++) {
             if( st[j].total< st[j+1].total) {
                 student temp = st[j];
-                st[j] = st[i];
-                st[i] = temp;
+                st[j] = st[j+1];
+                st[j+1] = temp;
             }
             if(st[j].total == st[j+1].total&&st[j].idx > st[j+1].idx) {
                 student temp = st[j];
