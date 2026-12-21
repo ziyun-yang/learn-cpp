@@ -124,6 +124,7 @@ add_executable(09_04_binary_search_recursive.c 09-递归程序设计/exercises/0
 # ========== 第10章 文件 ==========
 
 ## examples
+add_executable(10_01_calculate_file_ch_line.c 10-文件/examples/10_01_calculate_file_ch_line.c)
 
 ## exercises
 
