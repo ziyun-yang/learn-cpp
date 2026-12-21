@@ -161,3 +161,4 @@ add_executable(final_review_01_is_prime.c 期末模拟/3/final_review_01_is_prim
 add_executable(final_review_02_str_reverse.c 期末模拟/3/final_review_02_str_reverse.c)
 add_executable(final_review_03_array_search.c 期末模拟/3/final_review_03_array_search.c)
 add_executable(final_review_04_row_col_sum.c 期末模拟/3/final_review_04_row_col_sum.c)
+add_executable(final_review_05_sort_deduplicate.c 期末模拟/3/final_review_05_sort_deduplicate.c)
