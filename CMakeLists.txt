@@ -125,6 +125,7 @@ add_executable(09_04_binary_search_recursive.c 09-递归程序设计/exercises/0
 
 ## examples
 add_executable(10_01_calculate_file_ch_line.c 10-文件/examples/10_01_calculate_file_ch_line.c)
+add_executable(10_02_copy_a_to_b.c 10-文件/examples/10_02_copy_a_to_b.c)
 
 ## exercises
 
@@ -155,3 +156,4 @@ add_executable(final_set2_03_row_max.c 期末模拟/2/final_set2_03_row_max.c)
 add_executable(final_set2_04_my_strcpy.c 期末模拟/2/final_set2_04_my_strcpy.c)
 add_executable(final_set2_05_insertion_sort.c 期末模拟/2/final_set2_05_insertion_sort.c)
 add_executable(final_set2_06_stu_score_sort.c 期末模拟/2/final_set2_06_stu_score_sort.c)
+
