@@ -167,3 +167,4 @@ add_executable(final_review_07_my_strcat.c 期末模拟/3/final_review_07_my_str
 add_executable(final_review_08_struct_sort.c 期末模拟/3/final_review_08_struct_sort.c)
 add_executable(final_review_09_file_char_count.c 期末模拟/3/final_review_09_file_char_count.c)
 add_executable(final_review_10_file_score_sort.c 期末模拟/3/final_review_10_file_score_sort.c)
+add_executable(big_num_add_50.c 期末模拟/big_num_add_50.c)
