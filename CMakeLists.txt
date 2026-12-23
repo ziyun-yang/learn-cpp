@@ -92,6 +92,7 @@ add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base
 
 ## examples
 add_executable(07_01_pointer_strchr.c 07-指针/examples/07_01_pointer_strchr.c)
+add_executable(07_02_pointer_array_reverse.c 07-指针/examples/07_02_pointer_array_reverse.c)
 
 ## exercises
 add_executable(07_01_my_strlen.c 07-指针/exercises/07_01_my_strlen.c)
