@@ -71,6 +71,7 @@ add_executable(05_o4_automorphic_number.c 05-函数/exercises/05_o4_automorphic_
 
 ## examples
 add_executable(06_01_bubble_sort.c 06-数组/examples/06_01_bubble_sort.c)
+add_executable(06_02_odd_even_reorder.c 06-数组/examples/06_02_odd_even_reorder.c)
 
 ## exercises
 add_executable(06_01_bracket_matching.c 06-数组/exercises/06_01_bracket_matching.c)
@@ -93,6 +94,7 @@ add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base
 ## examples
 add_executable(07_01_pointer_strchr.c 07-指针/examples/07_01_pointer_strchr.c)
 add_executable(07_02_pointer_array_reverse.c 07-指针/examples/07_02_pointer_array_reverse.c)
+add_executable(07_03_most_frequent_char.c 07-指针/examples/07_03_most_frequent_char.c)
 
 ## exercises
 add_executable(07_01_my_strlen.c 07-指针/exercises/07_01_my_strlen.c)
@@ -171,4 +173,3 @@ add_executable(final_review_09_file_char_count.c 期末模拟/3/final_review_09_
 add_executable(final_review_10_file_score_sort.c 期末模拟/3/final_review_10_file_score_sort.c)
 add_executable(big_num_add_50.c 期末模拟/big_num_add_50.c)
 add_executable(recur_ptr_2d_sum.c 期末模拟/recur_ptr_2d_sum.c)
-add_executable(07_03_most_frequent_char.c 07-指针/examples/07_03_most_frequent_char.c)
