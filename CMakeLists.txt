@@ -171,3 +171,4 @@ add_executable(final_review_09_file_char_count.c 期末模拟/3/final_review_09_
 add_executable(final_review_10_file_score_sort.c 期末模拟/3/final_review_10_file_score_sort.c)
 add_executable(big_num_add_50.c 期末模拟/big_num_add_50.c)
 add_executable(recur_ptr_2d_sum.c 期末模拟/recur_ptr_2d_sum.c)
+add_executable(07_03_most_frequent_char.c 07-指针/examples/07_03_most_frequent_char.c)
