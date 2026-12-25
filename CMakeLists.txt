@@ -104,6 +104,7 @@ add_executable(07_04_str_delete.c 07-指针/exercises/07_04_str_delete.c)
 add_executable(07_05_valid_identifier.c 07-指针/exercises/07_05_valid_identifier.c)
 add_executable(07_06_upper_mirror_replace.c 07-指针/exercises/07_06_upper_mirror_replace.c)
 add_executable(07_07_word_count.c 07-指针/exercises/07_07_word_count.c)
+add_executable(07_08_my_strcmp.c 07-指针/exercises/07_08_my_strcmp.c)
 
 # ========== 第8章 结构体 ==========
 
