@@ -176,3 +176,4 @@ add_executable(final_review_10_file_score_sort.c 期末模拟/3/final_review_10_
 add_executable(big_num_add_50.c 期末模拟/big_num_add_50.c)
 add_executable(recur_ptr_2d_sum.c 期末模拟/recur_ptr_2d_sum.c)
 add_executable(12_01_linked_list_reverse.c 12-动态数据结构/exercises/12_01_linked_list_reverse.c)
+add_executable(06_15_matrix_saddle_point.c 06-数组/exercises/06_15_matrix_saddle_point.c)
