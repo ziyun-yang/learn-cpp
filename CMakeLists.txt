@@ -88,6 +88,7 @@ add_executable(06_11_josephus_problem.c 06-数组/exercises/06_11_josephus_probl
 add_executable(06_12_number_to_english.c 06-数组/exercises/06_12_number_to_english.c)
 add_executable(06_13_spiral_matrix.c 06-数组/exercises/06_13_spiral_matrix.c)
 add_executable(06_14_decimal_to_base.c 06-数组/exercises/06_14_decimal_to_base.c)
+add_executable(06_15_matrix_saddle_point.c 06-数组/exercises/06_15_matrix_saddle_point.c)
 
 # ========== 第7章 指针 ==========
 
@@ -126,6 +127,7 @@ add_executable(09_01_combination_number.c 09-递归程序设计/exercises/09_01_
 add_executable(09_02_cut_stick.c 09-递归程序设计/exercises/09_02_cut_stick.c)
 add_executable(09_03_decimal_to_any_base_recursive.c 09-递归程序设计/exercises/09_03_decimal_to_any_base_recursive.c)
 add_executable(09_04_binary_search_recursive.c 09-递归程序设计/exercises/09_04_binary_search_recursive.c)
+add_executable(09_05_palindrome_string.c 09-递归程序设计/exercises/09_05_palindrome_string.c)
 
 # ========== 第10章 文件 ==========
 
@@ -148,6 +150,7 @@ add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/
 ## examples
 
 ## exercises
+add_executable(12_01_linked_list_reverse.c 12-动态数据结构/exercises/12_01_linked_list_reverse.c)
 
 #========== 期末模拟 ==========
 ## 1
@@ -175,5 +178,4 @@ add_executable(final_review_09_file_char_count.c 期末模拟/3/final_review_09_
 add_executable(final_review_10_file_score_sort.c 期末模拟/3/final_review_10_file_score_sort.c)
 add_executable(big_num_add_50.c 期末模拟/big_num_add_50.c)
 add_executable(recur_ptr_2d_sum.c 期末模拟/recur_ptr_2d_sum.c)
-add_executable(12_01_linked_list_reverse.c 12-动态数据结构/exercises/12_01_linked_list_reverse.c)
-add_executable(06_15_matrix_saddle_point.c 06-数组/exercises/06_15_matrix_saddle_point.c)
+
