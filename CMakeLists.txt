@@ -26,6 +26,7 @@ add_executable(03_05_score_level.c 03-分支程序设计/examples/03_05_score_le
 
 ## exercises
 add_executable(03_01_three_num_sort.c 03-分支程序设计/exercises/03_01_three_num_sort.c)
+add_executable(03_02_triangle_classify.c 03-分支程序设计/exercises/03_02_triangle_classify.c)
 
 # ========== 第4章 循环程序设计 ==========
 ## examples
