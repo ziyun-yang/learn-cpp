@@ -143,6 +143,7 @@ add_executable(10_03_read_student.c 10-文件/examples/10_03_read_student.c)
 # ========== 第11章 结构化程序开发 ==========
 
 ## examples
+add_executable(11_01_hundred_chickens.c 11-结构化程序开发/examples/11_01_hundred_chickens.c)
 
 ## exercises
 add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/11_01_integer_decomposition.c)
