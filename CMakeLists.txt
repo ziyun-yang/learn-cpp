@@ -67,6 +67,7 @@ add_executable(05_01_combination.c 05-函数/exercises/05_01_combination.c)
 add_executable(05_02_reverse_number.c 05-函数/exercises/05_02_reverse_number.c)
 add_executable(05_03_polygon_perimeter.c 05-函数/exercises/05_03_polygon_perimeter.c)
 add_executable(05_o4_automorphic_number.c 05-函数/exercises/05_o4_automorphic_number.c)
+add_executable(05_04_gcd_lcm.c 05-函数/exercises/05_04_gcd_lcm.c)
 
 # ========== 第6章 数组 ==========
 
