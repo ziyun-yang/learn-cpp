@@ -139,6 +139,7 @@ add_executable(10_02_copy_a_to_b.c 10-文件/examples/10_02_copy_a_to_b.c)
 add_executable(10_03_read_student.c 10-文件/examples/10_03_read_student.c)
 
 ## exercises
+add_executable(10_01_letter_frequency_file.c 10-文件/exercises/10_01_letter_frequency_file.c)
 
 # ========== 第11章 结构化程序开发 ==========
 
