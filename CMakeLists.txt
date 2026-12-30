@@ -113,6 +113,7 @@ add_executable(07_09_substring_count.c 07-指针/exercises/07_09_substring_count
 # ========== 第8章 结构体 ==========
 
 ## examples
+add_executable(08_01_date_day_of_year.c 08-结构体/examples/08_01_date_day_of_year.c)
 
 ## exercises
 add_executable(08_01_complex_operation.c 08-结构体/exercises/08_01_complex_operation.c)
