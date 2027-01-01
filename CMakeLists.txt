@@ -154,6 +154,7 @@ add_executable(11_01_integer_decomposition.c 11-结构化程序开发/exercises/
 # ========== 第12章 动态数据结构 ==========
 
 ## examples
+add_executable(12_01_merge_sorted_lists.c 12-动态数据结构/examples/12_01_merge_sorted_lists.c)
 
 ## exercises
 add_executable(12_01_linked_list_reverse.c 12-动态数据结构/exercises/12_01_linked_list_reverse.c)
