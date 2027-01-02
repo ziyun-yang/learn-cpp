@@ -30,6 +30,7 @@ add_executable(03_02_triangle_classify.c 03-分支程序设计/exercises/03_02_t
 
 # ========== 第4章 循环程序设计 ==========
 ## examples
+add_executable(04_01_perfect_numbers.c 04-循环程序设计/examples/04_01_perfect_numbers.c)
 
 ## exercises
 add_executable(04_01_count_nine_in_100.c 04-循环程序设计/exercisers/04_01_count_nine_in_100.c)
