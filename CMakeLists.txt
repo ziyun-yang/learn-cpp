@@ -75,6 +75,7 @@ add_executable(05_04_gcd_lcm.c 05-函数/exercises/05_04_gcd_lcm.c)
 ## examples
 add_executable(06_01_bubble_sort.c 06-数组/examples/06_01_bubble_sort.c)
 add_executable(06_02_odd_even_reorder.c 06-数组/examples/06_02_odd_even_reorder.c)
+add_executable(06_03_matrix_multiply.c 06-数组/examples/06_03_matrix_multiply.c)
 
 ## exercises
 add_executable(06_01_bracket_matching.c 06-数组/exercises/06_01_bracket_matching.c)
